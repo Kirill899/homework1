@@ -18,14 +18,17 @@
 .hero__title{
     font-family: var(--second-family);
     padding-bottom: 40px;
+    max-width: 570px;
 }
 
 .hero__text{
     padding-bottom: 80px;
+    max-width: 570px;
 }
 
 .hero__button{
     font-family: var(--font-family);
+    padding: 15px 51px;
     
 }
 .hero__img{
@@ -57,8 +60,10 @@
 
 
 
-@media (width <= 1280px){
-        
+@media (width <= 1480px){
+        .hero__title{
+            max-width: 500px;
+        }
        .hero__block-text{
         margin-left: 71px;
         margin-bottom: 50px;
@@ -181,9 +186,10 @@ max-width: 500px;
 
 @media (width<=1220px){
    
-
+ 
    .hero__title{
     font-size: 30px;
+    max-width: 400px;
    }
 
    .hero__text{
@@ -213,6 +219,12 @@ padding-bottom: 40px;
    }
    .hero__text{
     padding-bottom: 40px;
+   }
+   .hero__button{
+    font-weight: 400;
+    padding: 7px 26.5px;
+    font-size: 16px;
+    border-radius:3px;
    }
 }
 
@@ -296,9 +308,8 @@ padding-bottom: 40px;
         z-index: 2;
         font-size: 16px;
         border-radius: 3px;
-padding: 10px 20px;
-width: 141px;
-height: 36px;
+padding: 7px 26px;
+
         
     }
 

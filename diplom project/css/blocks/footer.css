@@ -39,21 +39,25 @@ color: #fff;
   flex-direction: column;    
 }
 
+.footer__block--bottom{
+  height: 100%;
+}
 
 .footer__copyright {
-  width: 100%;           
+            
   text-align: center;    
-  margin-top: 93px;     
+  
   font-size: 18px;
 line-height: 150%;
   color: #fff;
 white-space: nowrap;
+
 }
 
 
 .footer__heading {
   font-size: 20px;
-  font-weight: 500;
+  font-weight: 900;
   margin-bottom: 25px;      
                              
 }
@@ -68,7 +72,9 @@ white-space: nowrap;
   margin-bottom: 8px;        
 }
 
-
+.footer__item{
+  white-space: nowrap;
+}
 .footer__link{
 font-weight: 300;
 font-size: 18px;

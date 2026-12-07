@@ -23,10 +23,13 @@ color: #909090;
         margin-bottom: 30px;
     }
     .news__time{
+        display: inline-block;
         margin-bottom: 20px;
     }
     .news__title-medium{
         margin-bottom: 15px;
+        font-weight: 600;
+        max-width: 330px;
     }
     .news__text{
         margin-bottom: 20px;
@@ -50,6 +53,7 @@ color: #909090;
     .news__title-medium{
         margin-bottom: 6px;
         font-size: 14px;
+        font-weight: 600;
     }
     .news__text{
         margin-bottom: 10px;

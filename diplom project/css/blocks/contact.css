@@ -9,8 +9,8 @@
   gap: 135px;                      
  
 }
-.contact_block-left,
-.contact_block-right {
+.contact__block-left,
+.contact__block-right {
    flex: 1;                        
   min-width: 0;                   
   display: flex;
@@ -22,6 +22,12 @@ font-weight: 400;
 font-size: 16px;
 line-height: 120%;
 color: #000;}
+.contact__label-text{
+  font-weight: 400;
+font-size: 16px;
+line-height: 120%;
+color: #000;
+}
 .input {
   
   width: 100%; 
@@ -29,9 +35,10 @@ color: #000;}
   border-bottom: 1px solid #ababab; 
   outline: none; 
   background: transparent;
-  padding: 8px 0;
+  
   margin-bottom: 20px; 
-  font-size: 14px;
+  font-size: 18px;
+  
 }
 
 .contacts__legend{
@@ -39,7 +46,7 @@ color: #000;}
     font-family: var(--second-family);
     font-size: 42px;
     color: #111;
-    margin-bottom: 20px;
+    
     font-weight: 900;
 }
 .contacts input {
@@ -47,8 +54,9 @@ color: #000;}
   border-block-end: 1px solid #111;  
   outline: none;               
   background: transparent;      
-  padding: 8px 0;
-  font-size: 14px;
+  padding-bottom: 15px;
+  padding-top: 30px;
+  font-size: 18px;
   
 }
 
@@ -76,7 +84,8 @@ margin-bottom: 70px;
 .contact__label{
   display: flex;
   align-items: flex-start;
-  gap: 5px;cursor: pointer;
+  gap: 15px;
+  cursor: pointer;
 }
 
 .contact__checkbox{
@@ -86,7 +95,7 @@ margin-bottom: 70px;
   height: 0;
 }
 
-.conc__box{
+.contact__label-item{
   width: 19px;
 height: 19px;
   border: 1px solid #111;
@@ -96,11 +105,11 @@ height: 19px;
   flex-shrink: 0;
   border-radius: 3px;
 }
-.conc__img{
+.contact__label-img{
   opacity: 0;
 }
 
-.contact__checkbox:checked + .conc__box .conc__img{
+.contact__checkbox:checked + .contact__label-item .contact__label-img{
   opacity: 1;
 }
 

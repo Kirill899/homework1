@@ -6,6 +6,8 @@
 }
 .advantages__title{
     font-weight: 900;
+    font-size: 42px;
+    color: #111;
     font-family: var(--second-family);
 }
 
@@ -23,7 +25,7 @@
 .advantages__text{
     font-weight: 300;
 font-size: 18px;
-max-width:22ch ;
+max-width:275px ;
 margin-inline: auto;
 line-height: 130%;
 text-align: center;
@@ -49,6 +51,9 @@ padding-bottom: 46px;
     grid-template-columns: repeat(2, minmax(0, 1fr));
     gap: 20px;
     } 
+    .advantages__title{
+        font-size: 26px;
+    }
 }
 
 @media(width<567px){
@@ -105,7 +110,9 @@ padding-bottom: 46px;
      }
 
 }
-
+.advantages__title-size {
+    max-width: 197px;
+}
 
 
 

@@ -110,7 +110,7 @@ white-space: nowrap;
 }
 
     .header__actions-icon:hover{
-    color: var(--action-color);
+    color: var(--accent-color);
     }
 
 
