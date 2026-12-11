@@ -1,0 +1,134 @@
+.advantages__list{
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 20px;
+
+}
+.advantages__title{
+    font-weight: 900;
+    font-size: 42px;
+    color: #111;
+    font-family: var(--second-family);
+}
+
+.advantages__item{
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    box-shadow: 0 4px 41px 0 rgba(0, 0, 0, 0.05);
+}
+
+.advantages__img{
+    padding-top: 26px;
+}
+
+.advantages__text{
+    font-weight: 300;
+font-size: 18px;
+max-width:275px ;
+margin-inline: auto;
+line-height: 130%;
+text-align: center;
+color: #000;
+padding-bottom: 46px;
+}
+.advantages__title{
+    margin-bottom: 60px;
+}
+.advantages__title-medium{
+    font-family: var(--second-family);
+    font-weight: 900;
+    font-size: 20px;
+    text-align: center;
+    color: #000;
+    padding-bottom: 13px;
+    padding-top: 15px;
+}
+
+@media(width<992px){
+    .advantages__list{
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+    } 
+    .advantages__title{
+        font-size: 26px;
+    }
+}
+
+@media(width<567px){
+         
+
+     
+          .advantages__title{
+            font-size: 20px;
+            margin-bottom: 30px;
+          }
+
+        .advantages__title-medium{
+          font-size: 14px;
+        }
+     .advantages__text{
+        font-size: 12px;
+        max-width: 140px;
+     }
+      
+.advantages__img{
+    padding-top: 0;
+}
+
+
+     
+}
+@media(width <600px){
+    .advantages{
+        padding-top: 46px;
+    }
+}
+@media(width <768px){
+    .advantages{
+        padding-top: 60px;
+        padding-bottom: 70px;
+        margin-bottom: 0;
+    }
+}
+@media(width<567px){
+.advantages{
+   padding-top: 46px;
+   padding-bottom: 46px;
+}
+.advantages__list{
+    display: grid;
+    grid-template-columns:1fr;
+
+}
+
+
+    .advantages__item{
+    display: grid;
+    grid-template-columns:auto 1fr ;
+    align-items: center;
+    text-align: left;
+    
+}
+
+.advantages__title-medium{
+    padding-top: 30px;
+    font-size: 13px;
+    
+    
+}
+.advantages__text{
+        font-size: 12px;
+        padding-bottom: 30px;
+     }
+
+}
+.advantages__title-size {
+    max-width: 197px;
+}
+
+
+
+
+

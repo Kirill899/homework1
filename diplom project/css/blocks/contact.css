@@ -1,0 +1,162 @@
+.contacts{
+  margin-bottom: 0;
+  padding-top: 150px;
+  background-color: #f8f8f8;
+  padding-bottom: 114px;
+}
+.contacts__container {
+  display: flex;
+  justify-content: space-between; 
+  gap: 135px;                      
+ 
+}
+.contact__block-left,
+.contact__block-right {
+   flex: 1;                        
+  min-width: 0;                   
+  display: flex;
+  flex-direction: column;
+}
+
+.contact__label{
+font-weight: 400;
+font-size: 16px;
+line-height: 120%;
+color: #000;}
+.contact__label-text{
+  font-weight: 400;
+font-size: 16px;
+line-height: 120%;
+color: #000;
+}
+.input {
+  
+  width: 100%; 
+  border: none;
+  border-bottom: 1px solid #ababab; 
+  outline: none; 
+  background: transparent;
+  
+  margin-bottom: 20px; 
+  font-size: 18px;
+  
+}
+
+.contacts__legend{
+    display: inline-block;
+    font-family: var(--second-family);
+    font-size: 42px;
+    color: #111;
+    
+    font-weight: 900;
+}
+.contacts input {
+  border: none;                
+  border-block-end: 1px solid #111;  
+  outline: none;               
+  background: transparent;      
+  padding-bottom: 15px;
+  padding-top: 30px;
+  font-size: 18px;
+  
+}
+
+.input__tel{
+margin-bottom: 70px;
+}
+.contacts__button{
+    border-radius: 3px;
+    padding: 15px 46px;
+    background: #111;
+    font-weight: 400;
+    font-size: 24px;
+    color: #fff;
+    width: fit-content;
+    margin-bottom: 35px;
+}
+
+.contact__email-input{
+  margin-bottom: 70px;
+}
+.contact__tel-input{
+  margin-bottom: 70px;
+}
+
+.contact__label{
+  display: flex;
+  align-items: flex-start;
+  gap: 15px;
+  cursor: pointer;
+}
+
+.contact__checkbox{
+  position: absolute;
+  opacity: 0;
+  width: 0;
+  height: 0;
+}
+
+.contact__label-item{
+  width: 30px;
+height: 30px;
+  border: 1px solid #111;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  border-radius: 3px;
+}
+.contact__label-img{
+  opacity: 0;
+}
+
+.contact__checkbox:checked + .contact__label-item .contact__label-img{
+  opacity: 1;
+}
+
+@media(width<992px){
+  .contacts__legend{
+    font-size: 25px;
+  }
+
+}
+
+@media(width<770px){
+  .contacts{
+    padding-top: 63px;
+    padding-bottom: 70px;
+  }
+  .contacts__container{
+        gap: 10px;
+  }
+  .contacts__legend{
+    font-size: 20px;
+  }
+  .contacts__button{
+    
+font-size: 16px;
+  }
+  .contact__tel-input{
+    margin-bottom: 40px;
+  }
+  .contact__email-input{
+    margin-bottom: 40px;
+  }
+  .contact__label{
+    font-size: 10px;
+line-height: 120%;
+color: #000;
+  }
+}
+
+@media(width<560px){
+  .contacts__container{
+    flex-direction: column;
+  }
+  .input__tel{
+    margin-bottom: 36px;
+  }
+  .contact__email-input{
+    margin-bottom: 36px;
+  }
+}
