@@ -1,35 +1,55 @@
-//Задание 1
+//Задача 1
 
-for(let i = 1; i<=20; i++){
-    if(i % 4 === 1){
-        console.log(i);
+const calculateFinalPrice = (basePrice, discountPercent, taxRate) => {
+    const result = basePrice-basePrice * discountPercent / 100;
+    const finalPrice = result + result * taxRate;
+    return finalPrice;
+    
+}
+console.log(calculateFinalPrice(100, 10, 0.2));
+
+
+//Задача 2
+
+const checkCode = (code, attempt) =>{
+    if(code === "7777" || code === "1234" && attempt > 3 ){
+        return "Открыто";
+    } else {
+        return "Закрыто"
     }
 }
 
-//Задание 2
+console.log(checkCode("7777"));
 
-const number = +prompt("Введите число");
+//Задача 3
 
-let factorial = 1;
-
-for(let i = 1; i<=number; i++){
-   factorial= factorial*i;
+const getTimeOfDay = (time) =>{
+    if(time >= 0 && time <= 5 ){
+       return "Ночь";
+    } else if (time >= 6 && time <= 11 ){
+       return "Утро";
+    }else if (time >= 12 && time <= 17 ){
+       return "День";
+    }else if (time >= 18 && time <= 23 ){
+       return "Вечер";
+    } else {
+        return "Некорректное время"
+    }
 
 }
 
-console.log(factorial);
+console.log(getTimeOfDay(7));
 
-//Задание 3
+//Задача 4
 
-let board ="";
-
-for(let i = 0; i<8; i++){
-   let row = "";
-   for(let j = 0; j<8; j++){
-      if((i + j) % 2 === 0) row+="Ч";
-      else row +="N";
-   }
-    board +=row + "\n";
+function findFirstEven(start, end){
+    for(let i = start; i<=end; i++){
+        if(i % 2 === 0){
+           return i;
+        } 
+    } 
+        return "Четных чисел нет";
     
 }
-console.log(board);
+console.log(findFirstEven(11,11));
+
